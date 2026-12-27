@@ -1,0 +1,11 @@
+From: outreach@example.invalid
+Subject: Partnership proposal: book a demo of our platform
+Date: 2026-12-28 08:20 JST
+
+Hello,
+
+This is a fictional sample. Our platform helps teams automate reporting.
+Would you like to book a demo or start a free trial this week?
+We can also share a case study webinar recording.
+
+Best regards

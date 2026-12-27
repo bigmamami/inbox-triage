@@ -1,0 +1,10 @@
+From: jane@example.invalid
+Subject: Question about pricing and availability
+Date: 2026-12-28 13:05 JST
+
+Hello,
+
+This is a fictional sample. Could you send me a quote for 50 units?
+How much would shipping cost, and do you offer volume discounts?
+
+Thank you
